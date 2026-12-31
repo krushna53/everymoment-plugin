@@ -1,7 +1,7 @@
 {
   "name": "everymoment",
   "displayName": "EveryMoment Wedding Invitations & Birthdays",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Create wedding invitations and websites, and celebrate your team's birthdays and work anniversaries. Visit https://everymoment.in",
   "icon": "./.claude-plugin/icon.png",
   "author": {
@@ -22,5 +22,8 @@
     "hr",
     "email"
   ],
-  "privacyPolicyUrl": "https://everymoment.in/privacy"
+  "privacyPolicyUrl": "https://everymoment.in/privacy",
+  "documentationUrl": "https://github.com/krushna53/everymoment-plugin#readme",
+  "supportUrl": "https://everymoment.in/contact",
+  "termsOfServiceUrl": "https://everymoment.in/terms"
 }
