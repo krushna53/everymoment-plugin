@@ -1,5 +1,6 @@
 {
   "name": "everymoment-plugins",
+  "description": "The EveryMoment plugin for Claude",
   "owner": {
     "name": "EveryMoment",
     "url": "https://everymoment.in"
