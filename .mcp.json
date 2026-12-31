@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "everymoment-wedding": {
+      "type": "http",
+      "url": "https://everymoment.in/mcp/weddings"
+    },
+    "everymoment-event-mailer": {
+      "type": "http",
+      "url": "https://everymoment.in/api/mcp"
+    }
+  }
+}

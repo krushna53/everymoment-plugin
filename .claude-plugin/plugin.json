@@ -1,0 +1,26 @@
+{
+  "name": "everymoment",
+  "displayName": "EveryMoment",
+  "version": "1.1.2",
+  "description": "Create wedding invitations and websites, and celebrate your team's birthdays and work anniversaries. Visit https://everymoment.in",
+  "icon": "./logo.png",
+  "author": {
+    "name": "EveryMoment",
+    "url": "https://everymoment.in"
+  },
+  "homepage": "https://everymoment.in",
+  "repository": "https://github.com/krushna53/everymoment-plugin",
+  "license": "MIT",
+  "keywords": [
+    "wedding",
+    "invitation",
+    "shaadi",
+    "rsvp",
+    "custom-design",
+    "birthday",
+    "work-anniversary",
+    "hr",
+    "email"
+  ],
+  "privacyPolicyUrl": "https://everymoment.in/privacy"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "everymoment-plugins",
+  "owner": {
+    "name": "EveryMoment",
+    "url": "https://everymoment.in"
+  },
+  "plugins": [
+    {
+      "name": "everymoment",
+      "source": "./",
+      "description": "Wedding invitations and websites, and team birthdays and work anniversaries, from everymoment.in"
+    }
+  ]
+}
