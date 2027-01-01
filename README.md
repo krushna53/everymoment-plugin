@@ -4,8 +4,6 @@
 
 [Website](https://everymoment.in) · [Wedding designs](https://everymoment.in/weddings/designs) · [Pricing](https://everymoment.in/pricing) · [Contact](https://everymoment.in/contact)
 
-![Three EveryMoment wedding designs: Royal Elephant, Sacred Garden and Curtain Card](images/designs.jpg)
-
 - **Couples and families:** turn a rough message into a finished wedding invitation or website.
 - **Wedding planners:** go from client details to checked wording faster.
 - **Companies:** remember every colleague's birthday and work anniversary.
