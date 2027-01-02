@@ -18,10 +18,13 @@ Try:
 - "Check this wedding card for mistakes."
 - "We met on a train. Give us ideas for a card about that."
 - "Write a WhatsApp invite and a reminder for our guests."
+- "Plan a 3D animated reel for our haldi and wedding."
 
 For a design made only for you, Claude helps you find an idea, shows a concept picture and writes a brief. You send the brief to EveryMoment, who reply with the price and time and make the card.
 
 You save, pay for and publish the invitation yourself on everymoment.in.
+
+For a 3D or AI animated reel, Claude plans the scenes, writes the picture and movement prompts, and explains how to join the clips and add your names. The clips are made in an AI video tool that you choose and sign in to, which may charge you.
 
 ## Birthdays and work anniversaries
 
@@ -53,15 +56,18 @@ On claude.ai, open **Customize > Plugins > Add > Add marketplace** and enter thi
 | Skill | custom-design | Ideas, a concept picture and a brief for a one-of-a-kind design |
 | Skill | card-checker | Finds wrong dates, names and leftover sample text |
 | Skill | wedding-messages | Invites, reminders, thank-you notes and reel scripts |
+| Skill | wedding-reel | Plans a 3D, storybook or photo-real AI wedding reel, scene by scene |
 | Skill | birthday-posts | Prepares and publishes celebration posts |
 | Skill | birthday-emails | Previews and sends greeting emails |
 | Skill | mailer-setup | Connects LinkedIn, Instagram and your email sender |
 | Command | /wedding-card, /new-design, /whatsapp-invite | Start an invitation, a custom design or messages |
+| Command | /wedding-reel | Plan a 3D or AI animated wedding reel |
 | Command | /birthdays, /birthday-post | See celebrations or prepare a post |
 
 ## What it sends, and when
 
-- The plugin has no scripts and runs no code on your computer. It connects only to `https://everymoment.in`.
+- The plugin contains no scripts. It connects only to `https://everymoment.in`.
+- If you ask Claude to make a reel, Claude may use your own AI video tool, or a video program already on your computer, with your go-ahead. Scene details then go to that tool.
 - The wedding connector receives your design search. The wedding skills do not send it names, dates or photos.
 - The Event Mailer connector works with the contacts in your own EveryMoment account after you sign in and allow access.
 - Three actions reach other people: publishing a post, sending greeting emails, and sending one test email. Claude shows you exactly what will go out and waits for your yes each time.
